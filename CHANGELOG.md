@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **#342 Dark mode toggle** - Added a navbar theme toggle that switches all dashboard pages between light and dark mode and persists the preference in localStorage
+
 ### Planned
 - Historical data API endpoints for trend retrieval
 - Trend visualization dashboards
